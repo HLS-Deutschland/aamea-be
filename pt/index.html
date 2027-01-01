@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AAMEA: mediação entre empresas e governos em África</title>
+<meta name="description" content="A AAMEA está a ser criada em Bruxelas para mediar entre empresas estrangeiras e governos em África, começando pela mineração e pela energia. Ainda não registada.">
+<link rel="canonical" href="https://www.aamea.be/pt/">
+<link rel="alternate" hreflang="en" href="https://www.aamea.be/">
+<link rel="alternate" hreflang="de" href="https://www.aamea.be/de/">
+<link rel="alternate" hreflang="fr" href="https://www.aamea.be/fr/">
+<link rel="alternate" hreflang="pt" href="https://www.aamea.be/pt/">
+<link rel="alternate" hreflang="x-default" href="https://www.aamea.be/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AAMEA: mediação entre empresas e governos em África">
+<meta property="og:description" content="A AAMEA está a ser criada em Bruxelas para mediar entre empresas estrangeiras e governos em África, começando pela mineração e pela energia. Ainda não registada.">
+<meta property="og:url" content="https://www.aamea.be/pt/">
+<meta property="og:image" content="https://www.aamea.be/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@400;600&display=swap">
+<style>
+/* Tokens: AAMEA Design Guide v1.1. Gold only ever runs vertically; horizontal lines use --line. */
+:root{
+  --navy:#0D1B2A; --gold:#C9A84C; --gold-ink:#7A5E1A; --paper:#FFFFFF; --paper-2:#F2EFE9;
+  --band:#0D1B2A; --on-band:#F2EFE9; --ink:#1A2533; --ink-muted:#5B6573; --line:#D9D2C3;
+  --serif:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",Arial,Helvetica,sans-serif;
+  --mono:"IBM Plex Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--gold-ink:#D9BC6A;--paper:#0D1B2A;--paper-2:#16283D;--band:#0D1B2A;--ink:#F2EFE9;--ink-muted:#A9B3BF;--line:#2C415A}
+}
+:root[data-theme="dark"]{--gold-ink:#D9BC6A;--paper:#0D1B2A;--paper-2:#16283D;--band:#0D1B2A;--ink:#F2EFE9;--ink-muted:#A9B3BF;--line:#2C415A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/21px var(--sans);-webkit-text-size-adjust:100%}
+/* page edge: 2px gold hairline outermost, 8px navy bar beside it, full height */
+body{border-left:2px solid var(--gold);box-shadow:inset 8px 0 0 var(--navy)}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px 0 32px}
+a{color:var(--gold-ink);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px}
+.eyebrow{font:600 11px/14px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.meta{font:400 11px/14px var(--mono)}
+
+/* header band */
+header.band{background:var(--band);color:var(--on-band);padding:32px 0 48px}
+header.band .eyebrow{color:var(--gold)}
+.topline{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.topline .meta{color:var(--on-band);opacity:.85;text-align:right}
+h1{font:600 44px/48px var(--serif);margin:16px 0 16px;color:var(--gold);letter-spacing:.02em}
+.lead{font:400 17px/25px var(--serif);max-width:34em;margin:0}
+nav{margin-top:32px;display:flex;gap:24px;flex-wrap:wrap}
+nav a{color:var(--on-band);font-weight:600;text-decoration:none;padding:4px 0;border-bottom:0}
+nav a:hover{color:var(--gold)}
+
+/* key message */
+.key{background:var(--band);color:var(--on-band);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.key .wrap{padding-top:24px;padding-bottom:24px}
+.key p{margin:0;font:600 20px/26px var(--serif);border-left:2px solid var(--gold);padding-left:16px;max-width:30em}
+.key span{color:var(--gold)}
+
+section{padding:48px 0 0}
+h2{font:600 20px/26px var(--serif);margin:0 0 24px;border-left:2px solid var(--gold);padding-left:12px}
+h2.title{font-size:30px;line-height:36px}
+p{margin:0 0 16px;max-width:40em}
+.small{font-size:12px;line-height:17px;color:var(--ink-muted)}
+.statements{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin:0;padding:0;list-style:none}
+.statements li{background:var(--paper-2);border-left:4px solid var(--gold);padding:16px;font:400 17px/25px var(--serif)}
+
+.tiles{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+.tile{border:1px solid var(--line);padding:16px}
+.tile b{display:block;font:600 26px/30px var(--serif);color:var(--gold-ink);margin-bottom:8px}
+.tile span{color:var(--ink-muted)}
+
+.grid2{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+.panel{background:var(--paper-2);border-left:4px solid var(--gold);padding:16px}
+.panel h3{font:600 14px/20px var(--sans);margin:0 0 8px}
+.panel p{margin:0}
+.principles{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.principles li{border-left:2px solid var(--gold);padding-left:12px}
+.principles b{font-weight:600}
+.ready{margin-top:24px}
+
+/* annex */
+details{border:1px solid var(--line);margin:0 0 12px}
+summary{cursor:pointer;padding:12px 16px;font:600 14px/20px var(--sans);list-style:none;background:var(--paper-2)}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";display:inline-block;width:20px;color:var(--gold-ink);font-weight:600}
+details[open] summary::before{content:"–"}
+details .in{padding:16px}
+details .in p{max-width:none}
+.reading{background:var(--paper-2);border-left:4px solid var(--gold);padding:12px 16px;margin:16px 0 0}
+dl{margin:0}
+dt{font:600 11px/14px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);margin-top:12px}
+dd{margin:2px 0 0}
+ol.ing{margin:0;padding-left:24px}
+ol.ing li::marker{color:var(--gold-ink);font-weight:600}
+
+footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 48px;color:var(--ink-muted);font-size:12px;line-height:17px}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer p{max-width:none;margin:0 0 8px}
+footer .legal{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+footer .legal p{max-width:72ch}
+
+@media (max-width:760px){
+  .wrap{padding:0 16px 0 24px}
+  h1{font-size:36px;line-height:40px}
+  .statements,.tiles,.grid2{grid-template-columns:1fr}
+  .topline .meta{text-align:left}
+}
+@media print{body{box-shadow:inset 8px 0 0 var(--navy)} details{break-inside:avoid} details:not([open]) .in{display:block}}
+
+/* new homepage */
+header.band h1{font:600 38px/46px var(--serif);letter-spacing:0;max-width:21em;color:var(--on-band)}
+header.band .name{font:600 26px/30px var(--serif);color:var(--gold)}
+.status{margin:24px 0 0;border-left:2px solid var(--gold);padding-left:12px;max-width:40em}
+.btn{display:inline-block;margin-top:24px;background:var(--gold);color:#0D1B2A;font:600 15px/20px var(--sans);padding:12px 20px;text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--on-band);outline-offset:3px}
+.stand{font:400 24px/33px var(--serif);max-width:30em}
+.indep{font-size:15px;line-height:23px}
+.three .panel{display:flex;flex-direction:column;align-items:flex-start}.three .panel p{flex:1}
+.panel .btn{margin-top:16px;font-size:14px;padding:12px 16px}
+/* later: <img class="photo" alt="Name"> as first child of a founder panel */
+.photo{display:block;width:120px;height:150px;object-fit:cover;margin:0 0 16px}
+.three{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
+.panel p{font-size:15px;line-height:23px}
+.steps{margin:0 0 16px;padding-left:24px;font-size:15px;line-height:23px}
+.steps li{margin-bottom:8px}.steps li::marker{color:var(--gold-ink);font-weight:600}
+@media (max-width:760px){.three{grid-template-columns:1fr}header.band h1{font-size:28px;line-height:35px}}
+.lang{display:flex;gap:4px;justify-content:flex-end;margin:-12px 0 8px}
+.lang a,.lang b{min-width:36px;padding:10px 6px;text-align:center;font:600 13px/20px var(--sans);color:var(--on-band);text-decoration:none}
+.lang b{color:var(--gold)}.lang a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="lang" role="navigation" aria-label="Idioma"><a href="../de/index.html" lang="de" hreflang="de" title="Deutsch">DE</a><a href="../index.html" lang="en" hreflang="en" title="English">EN</a><a href="../fr/index.html" lang="fr" hreflang="fr" title="Français">FR</a><b aria-current="true" title="Português">PT</b></div>
+  <div class="name">AAMEA</div>
+  <span class="eyebrow">African Advisors for Mining and Energy Association</span>
+  <h1>Quando um negócio em África fica bloqueado entre empresas e governos, estruturamos a solução.</h1>
+  <p class="lead">A AAMEA está a ser criada em Bruxelas para mediar entre empresas estrangeiras, os governos dos países onde trabalham e os governos dos seus países de origem. Começamos pela mineração e pela energia.</p>
+  <p class="status">Em constituição, ainda não registada.</p>
+  <nav aria-label="Secções da página"><a href="#brings">Com quem trabalhamos</a><a href="#founders">Membros fundadores</a><a href="#start">Como começamos</a><a href="#independence">Independência</a><a href="#contact">Contacto</a></nav>
+</div></header>
+<main class="wrap">
+<section id="stand"><h2>O que defendemos</h2><p class="stand">A industrialização de África deve medir-se pelo valor criado e retido em África.</p><p class="indep quote">O que falta ao continente «não é visão, é execução».<br><b>Jeremiah Kingsley Mamabolo</b>, membro fundador (traduzido do inglês)</p></section>
+<section id="brings"><h2>Com quem trabalhamos</h2><div class="three">
+  <div class="panel"><h3>Empresas</h3><p>Uma licença, uma nova regra ou uma questão em aberto entre autoridades está a atrasá-lo. Ajudamos a perceber quem decide e do que precisa para decidir, e reunimos as pessoas certas.</p><a class="btn" href="mailto:info@aamea.be?subject=O%20que%20est%C3%A1%20bloqueado">Diga-nos o que está bloqueado</a></div>
+  <div class="panel"><h3>Governos dos países de acolhimento</h3><p>Quer investimento nas suas condições. Asseguramos que as empresas compreendem as suas regras e chegam preparadas. A decisão continua a ser sua.</p><a class="btn" href="mailto:info@aamea.be?subject=Pedido%20de%20reuni%C3%A3o">Pedir uma reunião informativa</a></div>
+  <div class="panel"><h3>Financiadores e governos dos países de origem</h3><p>Quer saber o que ainda está em aberto e quem é responsável. Ajudamos as partes a expor isso com clareza. Não avaliamos nem recomendamos projetos.</p><a class="btn" href="mailto:info@aamea.be?subject=Conversa%20com%20a%20AAMEA">Fale connosco</a></div>
+</div></section>
+<section id="situations"><h2>Situações típicas, não casos anteriores</h2><ul class="steps">
+  <li>Duas autoridades esperam, cada uma, que a outra assine primeiro.</li>
+  <li>Uma nova regra de propriedade altera quem pode ser titular do seu contrato.</li>
+  <li>Um projeto precisa de estrada, energia e licença, e ninguém é responsável pelo conjunto.</li>
+</ul></section>
+<section id="founders"><h2>Membros fundadores</h2><div class="grid2">
+  <div class="panel"><p><a href="kingsley-mamabolo.html"><b>Jeremiah Kingsley Mamabolo</b></a> esteve à mesa do lado dos governos. Foi enviado especial da África do Sul para a região dos Grandes Lagos e chefiou a missão conjunta da União Africana e das Nações Unidas no Darfur. Participa a título pessoal.</p></div>
+  <div class="panel"><p><a href="gerhard-geschwinder.html"><b>Gerhard Geschwinder</b></a> esteve à mesa do lado das empresas. Dirigiu um grupo com sede em Pequim, com negócios internacionais em mais de 20 mercados, e negociou direitos de terra para um projeto agrícola de 7000 hectares na Zâmbia.</p></div>
+</div></section>
+<section id="start"><h2>Como começamos</h2><ol class="steps">
+  <li>Diz-nos o que está bloqueado e quem está envolvido.</li>
+  <li>Dizemos-lhe abertamente se podemos ajudar.</li>
+  <li>Se pudermos, combinamos consigo com quem falar e por que ordem.</li>
+</ol><p class="indep">O que nos disser permanece confidencial. Confirmamos a sua mensagem no prazo de 24 horas. No prazo de cinco dias úteis, dizemos-lhe se assumimos o assunto. Se o fizermos, recebe ao mesmo tempo um calendário com os próximos passos.</p><p>Até a AAMEA estar registada, nada é assinado em seu nome.</p></section>
+<section id="independence"><h2>Independência</h2><p class="indep">Não vendemos acesso a responsáveis públicos nem informação antecipada sobre concursos. As decisões cabem às autoridades competentes. Se tivermos um interesse num assunto, dizemo-lo antes de começar.</p><p class="indep">Só se pode ser membro da AAMEA por convite, e a adesão não se compra. Convidamos pessoas que ajudam ativamente a construir a AAMEA. As empresas que queiram apoiar o seu trabalho poderão aderir à Friends of Africa, uma associação separada, em preparação. Os seus membros não têm qualquer influência nas decisões da AAMEA.</p></section>
+<section id="contact">
+  <h2>Contacto</h2>
+  <div class="panel">
+    <p>A <b>AAMEA</b> está em fase de constituição como associação belga sem fins lucrativos (ASBL), em Bruxelas. Ainda não está registada.<br>
+    Para nos contactar: <a href="mailto:info@aamea.be">info@aamea.be</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row"><span>AAMEA · info@aamea.be</span></div>
+    <p style="margin-top:12px">African Advisors for Mining and Energy Association (AAMEA) — ASBL em constituição · Bruxelas, Bélgica. Associação belga sem fins lucrativos, ainda não registada.</p>
+    <p>Responsável pelo conteúdo: Gerhard Geschwinder, membro fundador · <a href="mailto:info@aamea.be">info@aamea.be</a> · <a href="#legal">Aviso legal e privacidade</a></p>
+    <p>aamea.be · aamea.org · aamea.africa · aamea.ngo</p>
+    <div id="legal" class="legal">
+      <p><strong>Aviso legal.</strong> Responsável pelo site: African Advisors for Mining and Energy Association (AAMEA), associação belga sem fins lucrativos (ASBL) em constituição, Bruxelas, Bélgica. A associação ainda não foi constituída nem inscrita no registo belga de pessoas coletivas; a sua constituição está em preparação. A sede e o número de empresa serão publicados aqui assim que forem atribuídos. Representada por e responsável pelo conteúdo: Gerhard Geschwinder, membro fundador. Contacto: <a href="mailto:info@aamea.be">info@aamea.be</a>.</p>
+      <p><strong>Privacidade.</strong> Este site não utiliza cookies nem ferramentas de análise ou rastreio. Está alojado no GitHub Pages (GitHub, Inc.), que trata o seu endereço IP para apresentar a página. Os tipos de letra são carregados do Google Fonts; ao fazê-lo, o seu navegador envia o seu endereço IP à Google. Se escrever para info@aamea.be, usamos a sua mensagem e o seu endereço apenas para responder. Questões sobre os seus dados: <a href="mailto:info@aamea.be">info@aamea.be</a>.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
