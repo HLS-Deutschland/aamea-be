@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AAMEA: mediation between companies and governments in Africa</title>
-<meta name="description" content="AAMEA is being founded in Brussels to mediate between foreign companies and governments in Africa, starting with mining and energy. Not yet registered.">
+<title>AAMEA: cooperation between companies and governments in Africa</title>
+<meta name="description" content="AAMEA is being established in Brussels to help companies, governments and financial institutions in Africa overcome obstacles to investment. Initial focus: mining and energy.">
 <link rel="canonical" href="https://www.aamea.be/">
 <link rel="alternate" hreflang="en" href="https://www.aamea.be/">
 <link rel="alternate" hreflang="de" href="https://www.aamea.be/de/">
@@ -12,181 +12,76 @@
 <link rel="alternate" hreflang="pt" href="https://www.aamea.be/pt/">
 <link rel="alternate" hreflang="x-default" href="https://www.aamea.be/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AAMEA: mediation between companies and governments in Africa">
-<meta property="og:description" content="AAMEA is being founded in Brussels to mediate between foreign companies and governments in Africa, starting with mining and energy. Not yet registered.">
+<meta property="og:title" content="AAMEA: cooperation between companies and governments in Africa">
+<meta property="og:description" content="AAMEA is being established in Brussels to help companies, governments and financial institutions in Africa overcome obstacles to investment. Initial focus: mining and energy.">
 <meta property="og:url" content="https://www.aamea.be/">
-<meta property="og:image" content="https://www.aamea.be/og.png">
+<meta property="og:image" content="https://www.aamea.be/og-en.png">
+<meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@400;600&display=swap">
-<style>
-/* Tokens: AAMEA Design Guide v1.1. Gold only ever runs vertically; horizontal lines use --line. */
-:root{
-  --navy:#0D1B2A; --gold:#C9A84C; --gold-ink:#7A5E1A; --paper:#FFFFFF; --paper-2:#F2EFE9;
-  --band:#0D1B2A; --on-band:#F2EFE9; --ink:#1A2533; --ink-muted:#5B6573; --line:#D9D2C3;
-  --serif:"IBM Plex Serif",Georgia,"Times New Roman",serif;
-  --sans:"IBM Plex Sans",Arial,Helvetica,sans-serif;
-  --mono:"IBM Plex Mono",Menlo,Consolas,monospace;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--gold-ink:#D9BC6A;--paper:#0D1B2A;--paper-2:#16283D;--band:#0D1B2A;--ink:#F2EFE9;--ink-muted:#A9B3BF;--line:#2C415A}
-}
-:root[data-theme="dark"]{--gold-ink:#D9BC6A;--paper:#0D1B2A;--paper-2:#16283D;--band:#0D1B2A;--ink:#F2EFE9;--ink-muted:#A9B3BF;--line:#2C415A}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:14px/21px var(--sans);-webkit-text-size-adjust:100%}
-/* page edge: 2px gold hairline outermost, 8px navy bar beside it, full height */
-body{border-left:2px solid var(--gold);box-shadow:inset 8px 0 0 var(--navy)}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px 0 32px}
-a{color:var(--gold-ink);text-underline-offset:3px}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--gold-ink);outline-offset:3px}
-.eyebrow{font:600 11px/14px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
-.meta{font:400 11px/14px var(--mono)}
-
-/* header band */
-header.band{background:var(--band);color:var(--on-band);padding:32px 0 48px}
-header.band .eyebrow{color:var(--gold)}
-.topline{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
-.topline .meta{color:var(--on-band);opacity:.85;text-align:right}
-h1{font:600 44px/48px var(--serif);margin:16px 0 16px;color:var(--gold);letter-spacing:.02em}
-.lead{font:400 17px/25px var(--serif);max-width:34em;margin:0}
-nav{margin-top:32px;display:flex;gap:24px;flex-wrap:wrap}
-nav a{color:var(--on-band);font-weight:600;text-decoration:none;padding:4px 0;border-bottom:0}
-nav a:hover{color:var(--gold)}
-
-/* key message */
-.key{background:var(--band);color:var(--on-band);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.key .wrap{padding-top:24px;padding-bottom:24px}
-.key p{margin:0;font:600 20px/26px var(--serif);border-left:2px solid var(--gold);padding-left:16px;max-width:30em}
-.key span{color:var(--gold)}
-
-section{padding:48px 0 0}
-h2{font:600 20px/26px var(--serif);margin:0 0 24px;border-left:2px solid var(--gold);padding-left:12px}
-h2.title{font-size:30px;line-height:36px}
-p{margin:0 0 16px;max-width:40em}
-.small{font-size:12px;line-height:17px;color:var(--ink-muted)}
-.statements{display:grid;gap:12px;grid-template-columns:repeat(3,1fr);margin:0;padding:0;list-style:none}
-.statements li{background:var(--paper-2);border-left:4px solid var(--gold);padding:16px;font:400 17px/25px var(--serif)}
-
-.tiles{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
-.tile{border:1px solid var(--line);padding:16px}
-.tile b{display:block;font:600 26px/30px var(--serif);color:var(--gold-ink);margin-bottom:8px}
-.tile span{color:var(--ink-muted)}
-
-.grid2{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
-.panel{background:var(--paper-2);border-left:4px solid var(--gold);padding:16px}
-.panel h3{font:600 14px/20px var(--sans);margin:0 0 8px}
-.panel p{margin:0}
-.principles{margin:0;padding:0;list-style:none;display:grid;gap:12px}
-.principles li{border-left:2px solid var(--gold);padding-left:12px}
-.principles b{font-weight:600}
-.ready{margin-top:24px}
-
-/* annex */
-details{border:1px solid var(--line);margin:0 0 12px}
-summary{cursor:pointer;padding:12px 16px;font:600 14px/20px var(--sans);list-style:none;background:var(--paper-2)}
-summary::-webkit-details-marker{display:none}
-summary::before{content:"+";display:inline-block;width:20px;color:var(--gold-ink);font-weight:600}
-details[open] summary::before{content:"–"}
-details .in{padding:16px}
-details .in p{max-width:none}
-.reading{background:var(--paper-2);border-left:4px solid var(--gold);padding:12px 16px;margin:16px 0 0}
-dl{margin:0}
-dt{font:600 11px/14px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);margin-top:12px}
-dd{margin:2px 0 0}
-ol.ing{margin:0;padding-left:24px}
-ol.ing li::marker{color:var(--gold-ink);font-weight:600}
-
-footer{margin-top:64px;border-top:1px solid var(--line);padding:24px 0 48px;color:var(--ink-muted);font-size:12px;line-height:17px}
-footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer p{max-width:none;margin:0 0 8px}
-footer .legal{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
-footer .legal p{max-width:72ch}
-
-@media (max-width:760px){
-  .wrap{padding:0 16px 0 24px}
-  h1{font-size:36px;line-height:40px}
-  .statements,.tiles,.grid2{grid-template-columns:1fr}
-  .topline .meta{text-align:left}
-}
-@media print{body{box-shadow:inset 8px 0 0 var(--navy)} details{break-inside:avoid} details:not([open]) .in{display:block}}
-
-/* new homepage */
-header.band h1{font:600 38px/46px var(--serif);letter-spacing:0;max-width:21em;color:var(--on-band)}
-header.band .name{font:600 26px/30px var(--serif);color:var(--gold)}
-.status{margin:24px 0 0;border-left:2px solid var(--gold);padding-left:12px;max-width:40em}
-.btn{display:inline-block;margin-top:24px;background:var(--gold);color:#0D1B2A;font:600 15px/20px var(--sans);padding:12px 20px;text-decoration:none}
-.btn:focus-visible{outline:2px solid var(--on-band);outline-offset:3px}
-.stand{font:400 24px/33px var(--serif);max-width:30em}
-.indep{font-size:15px;line-height:23px}
-.three .panel{display:flex;flex-direction:column;align-items:flex-start}.three .panel p{flex:1}
-.panel .btn{margin-top:16px;font-size:14px;padding:12px 16px}
-/* later: <img class="photo" alt="Name"> as first child of a founder panel */
-.photo{display:block;width:120px;height:150px;object-fit:cover;margin:0 0 16px}
-.three{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
-.panel p{font-size:15px;line-height:23px}
-.steps{margin:0 0 16px;padding-left:24px;font-size:15px;line-height:23px}
-.steps li{margin-bottom:8px}.steps li::marker{color:var(--gold-ink);font-weight:600}
-@media (max-width:760px){.three{grid-template-columns:1fr}header.band h1{font-size:28px;line-height:35px}}
-.lang{display:flex;gap:4px;justify-content:flex-end;margin:-12px 0 8px}
-.lang a,.lang b{min-width:36px;padding:10px 6px;text-align:center;font:600 13px/20px var(--sans);color:var(--on-band);text-decoration:none}
-.lang b{color:var(--gold)}.lang a:hover{color:var(--gold)}
-</style>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="band"><div class="wrap">
+<div class="bar"><div class="wrap">
+  <a class="name" href="#top">AAMEA</a>
+  <nav class="wide" aria-label="Page sections"><a href="#brings">Who we work with</a><a href="#situations">Situations</a><a href="#founders">Founders</a><a href="#start">How we work</a><a href="#independence">Independence</a><a href="#contact">Contact</a></nav>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="#brings">Who we work with</a><a href="#situations">Situations</a><a href="#founders">Founders</a><a href="#start">How we work</a><a href="#independence">Independence</a><a href="#contact">Contact</a></nav></details>
   <div class="lang" role="navigation" aria-label="Language"><a href="de/index.html" lang="de" hreflang="de" title="Deutsch">DE</a><b aria-current="true" title="English">EN</b><a href="fr/index.html" lang="fr" hreflang="fr" title="Français">FR</a><a href="pt/index.html" lang="pt" hreflang="pt" title="Português">PT</a></div>
-  <div class="name">AAMEA</div>
-  <span class="eyebrow">African Advisors for Mining and Energy Association</span>
+</div></div>
+<header class="top" id="top"><div class="wrap">
+  <p class="assoc"><span lang="en">African Advisors for Mining and Energy Association</span></p>
   <h1>When business in Africa gets stuck between companies and governments, we structure the solution.</h1>
-  <p class="lead">AAMEA is being founded in Brussels to mediate between foreign companies and the governments of the countries they work in. We bring in financiers, because both sides depend on financing. We start with mining and energy.</p>
+  <p class="lead">AAMEA is being established in Brussels to facilitate cooperation between African governments, domestic and international companies, and financial institutions. We help resolve obstacles to investment and identify potential difficulties before they become costly delays. Our initial focus is mining and energy.</p>
+  <a class="btn" href="mailto:info@aamea.be?subject=Request%20a%20first%20conversation">Request a first conversation</a>
   <p class="status">In formation, not yet registered.</p>
-  <nav aria-label="Page sections"><a href="#brings">Who we work with</a><a href="#founders">Founding members</a><a href="#start">How we start</a><a href="#independence">Independence</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main class="wrap">
-<section id="stand"><h2>What we stand for</h2><p class="stand">Africa’s industrialisation should be measured by the value created and retained in Africa.</p><p class="indep quote">What the continent lacks “isn’t vision, it’s implementation.”<br><b>Jeremiah Kingsley Mamabolo</b>, founding member</p></section>
-<section id="brings"><h2>Who we work with</h2><div class="three">
-  <div class="panel"><h3>Companies</h3><p>A permit, a new rule or an open question between authorities is holding you up. We help you find out who decides and what they need, and we bring the right people together.</p><a class="btn" href="mailto:info@aamea.be?subject=What%20is%20stuck">Tell us what is stuck</a></div>
-  <div class="panel"><h3>Host governments</h3><p>You want investment on your terms. We make sure companies understand your rules and come prepared. The decision stays with you.</p><a class="btn" href="mailto:info@aamea.be?subject=Request%20for%20a%20briefing">Request a briefing</a></div>
-  <div class="panel"><h3>Financiers</h3><p>You want to know what is still open and who is responsible for it. We bring you into the talks and help the parties set that out. We do not rate or recommend projects.</p><a class="btn" href="mailto:info@aamea.be?subject=Conversation%20with%20AAMEA">Talk to us</a></div>
+<section id="stand"><h2>What we stand for</h2>
+  <p class="big">Africa’s industrialisation should be measured by the value created and retained in Africa.</p>
+  <blockquote><p>What the continent lacks “isn’t vision, it’s implementation.”<br><b>Jeremiah Kingsley Mamabolo</b>, founding member</p></blockquote>
+  <p class="aim">We look first for general solutions that help everyone in the sector. Specific cases come after that. We are open to matters anywhere in Africa.</p>
+</section>
+<section id="brings"><h2>Who we work with</h2><p class="aim">We bring in financiers, because both sides depend on financing.</p><div class="three">
+  <div class="panel"><h3>Companies</h3><p>Whether you are preparing an investment or facing an existing obstacle, we help identify who is responsible, what is required and how the parties can move forward.</p><a class="btn" href="mailto:info@aamea.be?subject=Our%20situation">Describe your situation</a></div>
+  <div class="panel"><h3>Governments</h3><p>You want investment that delivers lasting economic value and respects national priorities. We help companies understand your requirements and bring the relevant parties together. Decisions remain with you.</p><a class="btn" href="mailto:info@aamea.be?subject=Request%20for%20a%20briefing">Request a briefing</a></div>
+  <div class="panel"><h3>Financial institutions</h3><p>You need clarity about outstanding issues, responsibilities and implementation risks. We bring you into the talks and help the parties establish a common understanding of what remains to be resolved. We do not rate or recommend investments.</p><a class="btn" href="mailto:info@aamea.be?subject=Conversation%20with%20AAMEA">Talk to us</a></div>
 </div></section>
-<section id="situations"><h2>Typical situations, not past cases</h2><ul class="steps">
+<section id="situations"><h2>Typical situations</h2><p class="sub">Illustrations, not past cases.</p><ul class="cases">
   <li>Two authorities each wait for the other to sign first.</li>
   <li>A new ownership rule changes who may hold your contract.</li>
   <li>A project needs road, power and a permit, and nobody owns the whole.</li>
+  <li>An investor wants to understand potential institutional obstacles before committing capital.</li>
+  <li>Financing is available, but outstanding government or infrastructure commitments prevent implementation.</li>
 </ul></section>
-<section id="founders"><h2>Founding members</h2><div class="grid2">
-  <div class="panel"><p><a href="kingsley-mamabolo.html"><b>Jeremiah Kingsley Mamabolo</b></a> has sat on the government side. He was South Africa’s Special Envoy to the Great Lakes Region and led the joint African Union and United Nations mission in Darfur. He takes part in a personal capacity.</p></div>
-  <div class="panel"><p><a href="gerhard-geschwinder.html"><b>Gerhard Geschwinder</b></a> has sat on the company side of the table. He led a Beijing-based group with cross-border business in more than 20 markets and negotiated land rights for a 7,000-hectare farming project in Zambia.</p></div>
+<section id="founders"><h2>Founding members</h2>
+  <p class="aim">Our founding members have worked on both sides of the negotiating table. We understand the responsibilities of governments and the commercial realities of international business. Our role is to help both sides find a workable way forward.</p>
+  <div class="two founders">
+  <div class="panel founder"><img class="photo" src="kingsley-mamabolo.jpg" alt="Jeremiah Kingsley Mamabolo" width="480" height="600"><div><h3><a href="kingsley-mamabolo.html">Jeremiah Kingsley Mamabolo</a></h3><p>He has sat on the government side. He was South Africa’s Special Envoy to the Great Lakes Region and led the joint African Union and United Nations mission in Darfur. He takes part in a personal capacity.</p></div></div>
+  <div class="panel founder"><img class="photo" src="gerhard-geschwinder.jpg" alt="Gerhard Geschwinder" width="480" height="600"><div><h3><a href="gerhard-geschwinder.html">Gerhard Geschwinder</a></h3><p>He has sat on the company side. He led a Beijing-based group with cross-border business in more than 20 markets and negotiated land rights for a 7,000-hectare farming project in Zambia.</p></div></div>
 </div></section>
-<section id="start"><h2>How we start</h2><ol class="steps">
+<section id="start"><h2>How we start and work</h2><ol class="steps">
   <li>You tell us what is stuck and who is involved.</li>
   <li>We tell you openly whether we can help.</li>
   <li>If we can, we agree with you whom to speak to, and in what order.</li>
-</ol><p class="indep">What you tell us stays confidential. We confirm your message within 24 hours. Within five working days, we tell you whether we will take it on. If we do, you receive a schedule with the next steps at the same time.</p><p>Until AAMEA is registered, nothing is signed in its name.</p></section>
-<section id="independence"><h2>Independence</h2><p class="indep">We do not sell access to officials or advance information on tenders. Decisions stay with the competent authorities. If we have an interest in a matter, we say so before we start.</p><p class="indep">Membership of AAMEA is by invitation only and cannot be bought. We invite people who actively help to build AAMEA. Companies that want to support its work will be able to join Friends of Africa, a separate association now in preparation. Its members have no say in AAMEA’s decisions.</p></section>
-<section id="contact">
-  <h2>Contact</h2>
-  <div class="panel">
-    <p><b>AAMEA</b> is in its founding phase as a Belgian non-profit association (ASBL), Brussels. It is not yet registered.<br>
-    To get in touch: <a href="mailto:info@aamea.be">info@aamea.be</a></p>
-  </div>
+</ol>
+  <p>Our objective is to help the parties establish a common understanding of the outstanding issues and agree on what needs to be done, by whom and in what sequence.</p>
+  <p>What you tell us stays confidential. We confirm your message within 24 hours. Within five working days, we tell you whether we will take it on. If we do, you receive a schedule with the next steps at the same time. Until AAMEA is registered, nothing is signed in its name.</p>
+  <div class="plain ref"><p class="tag">In development</p><h3>Referee</h3><p>A method that shows how well a project is prepared: what is claimed, what is verified, what is missing and what comes next. It is not a recommendation to invest.</p></div>
 </section>
-
+<section id="independence"><h2>Independence and funding</h2><div class="two">
+  <div><h3>Independence</h3><p>We do not sell access to officials or advance information on tenders. Decisions stay with the competent authorities. If we have an interest in a matter, we say so before we start.</p><p>Membership of AAMEA is only by joint invitation of the two founding members. There is no membership fee, and membership cannot be bought. We invite only people who actively help to build AAMEA.</p></div>
+  <div><h3>Funding</h3><p>AAMEA is to be funded through Friends of Africa, a separate association now in preparation. Companies that want to support our work can become members there, not of AAMEA.</p><p>Members of Friends of Africa have no say in AAMEA’s decisions.</p></div>
+</div></section>
+<section id="contact" class="contact"><h2>Contact</h2><p class="mail"><a href="mailto:info@aamea.be">info@aamea.be</a></p><a class="btn" href="mailto:info@aamea.be?subject=Request%20a%20first%20conversation">Request a first conversation</a><p class="hint">Please provide a brief description of your situation. We recommend withholding sensitive documents until appropriate confidentiality arrangements have been agreed.</p></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="row"><span>AAMEA · info@aamea.be</span></div>
-    <p style="margin-top:12px">African Advisors for Mining and Energy Association (AAMEA) — ASBL in formation · Brussels, Belgium. Belgian non-profit association, not yet registered.</p>
-    <p>Responsible for content: Gerhard Geschwinder, Founding member · <a href="mailto:info@aamea.be">info@aamea.be</a> · <a href="#legal">Legal notice and privacy</a></p>
-    <p>aamea.be · aamea.org · aamea.africa · aamea.ngo</p>
-    <div id="legal" class="legal">
+<footer><div class="wrap">
+  <p>African Advisors for Mining and Energy Association (AAMEA), ASBL in formation, Brussels, Belgium · <a href="mailto:info@aamea.be">info@aamea.be</a></p>
+  <p>Responsible for content: Gerhard Geschwinder, Founding member · aamea.be · aamea.org · aamea.africa · aamea.ngo</p>
+  <div id="legal" class="legal">
       <p><strong>Legal notice.</strong> Provider: African Advisors for Mining and Energy Association (AAMEA), a Belgian non-profit association (ASBL) in formation, Brussels, Belgium. The association has not yet been founded or entered in the Belgian register of legal entities; its founding is being prepared. Registered office and enterprise number will be published here once assigned. Represented by and responsible for content: Gerhard Geschwinder, Founding member. Contact: <a href="mailto:info@aamea.be">info@aamea.be</a>.</p>
-      <p><strong>Privacy.</strong> This site sets no cookies and uses no analytics or tracking. It is hosted on GitHub Pages (GitHub, Inc.), which processes your IP address to deliver the page. Fonts are loaded from Google Fonts; your browser sends your IP address to Google when it loads them. If you write to info@aamea.be, we use your message and address only to reply. Questions about your data: <a href="mailto:info@aamea.be">info@aamea.be</a>.</p>
+      <p><strong>Privacy.</strong> This site sets no cookies and uses no analytics or tracking. It is hosted on GitHub Pages (GitHub, Inc.), which processes your IP address to deliver the page. Fonts are stored on this site; nothing is loaded from other providers. If you write to info@aamea.be, we use your message and address only to reply. Questions about your data: <a href="mailto:info@aamea.be">info@aamea.be</a>.</p>
     </div>
-  </div>
-</footer>
+</div></footer>
+<script>document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})});</script>
 </body>
 </html>
